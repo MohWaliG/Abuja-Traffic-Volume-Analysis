@@ -69,10 +69,6 @@ Okada and Keke combined account for **48.5% of all traffic** — a distress sign
 
 ---
 
-## 📁 Repository Contents
-
----
-
 ## 🛠️ Tools Used
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
